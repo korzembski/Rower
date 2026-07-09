@@ -1,0 +1,4 @@
+# Lista adresów YouTube — jeden adres na linię.
+# Linie zaczynające się od # są pomijane.
+# Przykład:
+# https://www.youtube.com/watch?v=dQw4w9WgXcQ
